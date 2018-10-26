@@ -1,9 +1,9 @@
 Welcome to the Mingolote wiki!
 
-[Herramientas/Scripts](http://a.rellenar.luego)
+[Herramientas/Scripts](https://github.com/LevioSEC/Mingolote/wiki/Tools)
 
-[Técnicas](http://a.rellenar.luego)
+[Técnicas](https://github.com/LevioSEC/Mingolote/wiki/Techs)
 
-[Máquinas de práctica](http://a.rellenar.luego)
+[Máquinas de práctica](https://github.com/LevioSEC/Mingolote/wiki/Machines)
 
-[Enlaces de Interés](http://a.rellenar.luego)
+[Enlaces de Interés](https://github.com/LevioSEC/Mingolote/wiki/Links)
