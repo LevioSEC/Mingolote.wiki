@@ -1,12 +1,10 @@
 # Reverse shells
 ## Shells más estables e interactivas:
-* Opción 1:
+**En Reverse Shell (a veces basta con únicamente este primer paso)**
 
 `python -c 'import pty; pty.spawn("/bin/bash")'`
 
 `(Ctrl-Z)`
-
-* Opción 2:
 
 **En Kali**
 
