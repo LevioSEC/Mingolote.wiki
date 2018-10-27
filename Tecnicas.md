@@ -3,5 +3,5 @@
 * Etc...
 
 # Sistemas Operativos
-* Windows
-* Linux
+* [Windows](https://github.com/LevioSEC/Mingolote/wiki/Windows)
+* [Linux](https://github.com/LevioSEC/Mingolote/wiki/Linux)
