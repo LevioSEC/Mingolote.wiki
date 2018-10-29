@@ -22,7 +22,6 @@ reset
 export SHELL=bash
 export TERM=xterm-256color
 stty rows <num> columns <cols>
-
 alias ll='ls -lAh --color=auto'
 ```
 
