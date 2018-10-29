@@ -30,7 +30,7 @@
 ## En caso de haber otorgado permisos SUID a cosas que no deberían, probar los siguientes ejemplos:
 sudo find /etc -exec sh -i \;
 
-`sudo vi`
+`sudo vi`\n
 `:shell`
 
 sudo less file.txt
