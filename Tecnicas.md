@@ -3,7 +3,6 @@
 
 # Ataque a Servicios
 * [Web](https://github.com/LevioSEC/Mingolote/wiki/AtaquesWeb)
-
 * Etc...
 
 # Sistemas Operativos
