@@ -39,16 +39,19 @@
 -----------------------------
 
 `sudo less file.txt`
+
 `!bash`
 
 -----------------------------
 
 `sudo more long_file.txt`
+
 `!bash`
 
 -----------------------------
 
 En versiones de la 2.02 a la 5.21 de nmap:
 `nmap --iteractive`
+
 `!sh`
 
