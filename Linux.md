@@ -28,7 +28,9 @@
 
 # Escalar privilegios:
 ## En caso de haber otorgado permisos SUID a cosas que no deberían, probar los siguientes ejemplos:
-sudo find /etc -exec sh -i \;
+`sudo find /etc -exec sh -i \;`
+
+-----------------------------
 
 `sudo vi`
 
