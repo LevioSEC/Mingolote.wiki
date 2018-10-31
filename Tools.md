@@ -4,7 +4,7 @@
 # Pentesting
 
 # Web
-* https://github.com/EdOverflow/bugbounty-cheatsheet - Diversas cheatsheets para vulnerabilidades Web
+* https://github.com/EdOverflow/bugbounty-cheatsheet - Diversas cheatsheets/Payloads para vulnerabilidades Web
 
 # WiFi
 * https://github.com/yadox666/PythonScapyDot11_TheBook - **Python ScapyDot11** - Scripts python para Scapy orientados a auditorías WiFi. Necesita del libro Python ScapyDot11 para identificarlos.
