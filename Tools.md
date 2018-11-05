@@ -5,6 +5,7 @@
 
 # Web
 * https://github.com/EdOverflow/bugbounty-cheatsheet - Diversas cheatsheets/Payloads para vulnerabilidades Web
+* https://github.com/s0md3v/AwesomeXSS - Cheatsheet con comandos XSS
 
 # WiFi
 * https://github.com/yadox666/PythonScapyDot11_TheBook - **Python ScapyDot11** - Scripts python para Scapy orientados a auditorías WiFi. Necesita del libro Python ScapyDot11 para identificarlos.
