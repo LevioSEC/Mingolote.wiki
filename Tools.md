@@ -2,7 +2,7 @@
 * https://github.com/TheRook/subbrute - **SubBrute** - Herramienta de descubrimiento por fuerza bruta de subdominios asociados a los dominios proporcionados. Trae sus propios diccionarios.
 
 # Pentesting
-* https://github.com/chryzsh/awesome-windows-security/blob/master/README.md - Pentesting Windows, de todo un poco.
+* https://github.com/chryzsh/awesome-windows-security/blob/master/README.md - **Pentesting Windows**, de todo un poco.
 
 # Web
 * https://github.com/EdOverflow/bugbounty-cheatsheet - Diversas cheatsheets/Payloads para vulnerabilidades Web
