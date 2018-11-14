@@ -1,3 +1,4 @@
+### Fuerza bruta
   - Basic Auth Bruteforce: http://www.dailysecurity.net/2013/03/22/http-basic-authentication-dictionary-and-brute-force-attacks-with-burp-suite/
   - Brute Force con Hydra: 
     * Con listados para usuario y/o contraseña:
