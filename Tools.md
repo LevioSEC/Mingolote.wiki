@@ -3,6 +3,8 @@
 
 # Pentesting
 * https://github.com/chryzsh/awesome-windows-security/blob/master/README.md - **Pentesting Windows**, de todo un poco.
+* http://reznok.com/ssh-tunneling-magic/ - SSH Tunneling
+* http://reznok.com/netcat-tunneling-magic/ - NetCat Tunneling
 
 # Web
 * https://github.com/EdOverflow/bugbounty-cheatsheet - Diversas cheatsheets/Payloads para vulnerabilidades Web
