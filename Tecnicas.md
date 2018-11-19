@@ -15,3 +15,4 @@
 * [Metasploit](https://github.com/LevioSEC/Mingolote/wiki/Metasploit)
 * [Shells](https://github.com/LevioSEC/Mingolote/wiki/Shells)
 * [Compilar](https://github.com/LevioSEC/Mingolote/wiki/Compilar)
+* [Kali](https://github.com/LevioSEC/Mingolote/wiki/Kali)
