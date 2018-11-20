@@ -24,6 +24,8 @@ aircrack-ng -a2 -b [router bssid] -w [wordlist] [CAP_file]
 ```
 Donde -a es el método que aircrack usará para crackear el handshake (-a2 es WPA p.ej.)
 
+## WPA Enterprise:
+
 
 ## Hackeando redes **WEP**
 1. Iniciar la interfaz en modo monitor. Esto creará una nueva interfaz (mon0 o wlan0mon)
