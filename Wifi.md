@@ -1,6 +1,6 @@
 ## Proceso estándar - Captura de tráfico, crackeo y deautenticación
 
-* Comprobar si la tarjeta de red de la antena soporta modo monitor: Si aparece listada en ifconfig pero no en airmon-ng, NO soporta modo monitor.
+**OBS:** Comprobar si la tarjeta de red de la antena soporta modo monitor: Si aparece listada en ifconfig pero no en airmon-ng, NO soporta modo monitor.
 
 1. Iniciar la interfaz en modo monitor. Esto creará una nueva interfaz (mon0 o wlan0mon)
 ```
