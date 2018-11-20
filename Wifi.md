@@ -1,4 +1,4 @@
-## Proceso estándar - Captura de tráfico, crackeo y deautenticación
+## Proceso estándar WPA - Captura de tráfico, crackeo y deautenticación
 
 **OBS:** Comprobar si la tarjeta de red de la antena soporta modo monitor: Si aparece listada en ifconfig pero no en airmon-ng, NO soporta modo monitor.
 
