@@ -45,6 +45,7 @@ airodump-ng -c [channel] -bssid [bssid] -w [output_file] [monitor interface]
 aireplay-ng --arpreplay [monitor_interface] -e [ESSID] -h [client_bssid]
 ```
 **Nota:** Se pueden intercambiar indistintamente -b [BSSID] con -e [ESSID]
+
 5. Hay otras maneras en las que se puede realizar ese incremento de tráfico en la red.
    * Lanzar intentos de autenticación contra el AP
    ```
