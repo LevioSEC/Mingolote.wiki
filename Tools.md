@@ -1,3 +1,6 @@
+# General
+* https://github.com/enaqx/awesome-pentest - Repositorio enumerando diversas herramientas y enlaces de utilidad para todos los ámbitos.
+
 # Reconocimiento
 * https://github.com/TheRook/subbrute - **SubBrute** - Herramienta de descubrimiento por fuerza bruta de subdominios asociados a los dominios proporcionados. Trae sus propios diccionarios.
 
