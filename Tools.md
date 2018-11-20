@@ -20,3 +20,4 @@
 * https://gchq.github.io/CyberChef/ - **CyberChef** - Herramienta Online para múltiples operaciones de codificación, cifrado, formato de datos incluyendo concatenación de operaciones concurrentes.
 
 # Diccionarios/Cracking
+* https://github.com/danielmiessler/SecLists - **SecLists** - Repositorio con bastantes diccionarios y listas organizados por temática.
