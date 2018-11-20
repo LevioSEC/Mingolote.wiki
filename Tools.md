@@ -1,5 +1,7 @@
 # General
 * https://github.com/enaqx/awesome-pentest - Repositorio enumerando diversas herramientas y enlaces de utilidad para todos los ámbitos.
+* https://github.com/mgeeky/Penetration-Testing-Tools - Repositorio con Scripts con un poco de todo.
+* https://github.com/Aptive/penetration-testing-tools - Repositorio con Scripts con un poco de todo.
 
 # Reconocimiento
 * https://github.com/TheRook/subbrute - **SubBrute** - Herramienta de descubrimiento por fuerza bruta de subdominios asociados a los dominios proporcionados. Trae sus propios diccionarios.
